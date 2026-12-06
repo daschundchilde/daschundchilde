@@ -113,7 +113,7 @@ edu   : BS Information Technology @ TUP Manila (2025 – Present)
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=daschundchilde&theme=github_dark#gh-dark-mode-only" alt="Contribution and language summary" width="97%" />
+  <img src="https://streak-stats.demolab.com/?user=daschundchilde&hide_border=true&background=0D1117&ring=B026FF&fire=FF2E97&currStreakNum=00E5FF&currStreakLabel=A855F7&sideNums=c9d1d9&sideLabels=A855F7&dates=8b949e#gh-dark-mode-only" alt="GitHub Streak" width="97%" />
 </p>
 
 <p align="center">
