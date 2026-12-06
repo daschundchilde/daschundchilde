@@ -1,12 +1,11 @@
 <!---->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Hi!+I'm+Jazzpher+Garcia+%F0%9F%91%8B" alt="Full-Stack Developer, Homelab Administrator, Cybersecurity Enthusiast, BSIT Student" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Hi!+I'm+daschundchilde+%F0%9F%91%8B" alt="Full-Stack Developer, Homelab Administrator, Cybersecurity Enthusiast, BSIT Student" />
 </p>
 
 <p align="center">
   <a href="https://github.com/daschundchilde?tab=followers"><img src="https://img.shields.io/github/followers/daschundchilde?color=B026FF&label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=black" alt="GitHub followers" /></a>
-  <a href="https://www.linkedin.com/in/jazzpher-garcia-6598b73a8/"><img src="https://img.shields.io/badge/LINKEDIN-Jazzpher%20Garcia-00E5FF?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn: Jazzpher Garcia" /></a>
   <img src="https://img.shields.io/badge/STATUS-BUILDING-FF2E97?style=for-the-badge&logo=statuspage&logoColor=black" alt="Status: building" />
 </p>
 
@@ -21,14 +20,14 @@
 └─$ whoami
 dzzfy  ·  daschundchilde  ·  Manila, Philippines (PHT · UTC+8)
 
-┌──(schund㉿garciahomelab)-[~]
+┌──(schund㉿debihomelab)-[~]
 └─$ cat stack
 build : Full-stack web · React + TypeScript + Vite + FastAPI
 infra : HomeLab · Debian Server + Docker + Linux + Bash
 sec   : Cybersecurity · UFW + SSH + AdGuard + QA
 edu   : BS Information Technology @ TUP Manila (2025 – Present)
 
-┌──(schund㉿garciahomelab)-[~]
+┌──(schund㉿debihomelab)-[~]
 └─$ uptime
 <!-- public repo count and start year missing -->
 ```
@@ -62,7 +61,7 @@ edu   : BS Information Technology @ TUP Manila (2025 – Present)
 ### `// TOOLS_AND_HOMELAB`
 
 ![Linux](https://img.shields.io/badge/Linux-00E5FF?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu%20Server-FF2E97?style=for-the-badge&logo=ubuntu&logoColor=black)
+![Debian](https://img.shields.io/badge/Debian-FF2E97?style=for-the-badge&logo=debian&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-00E5FF?style=for-the-badge&logo=docker&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-FF2E97?style=for-the-badge&logo=git&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-B026FF?style=for-the-badge&logo=github&logoColor=white)
@@ -91,7 +90,7 @@ edu   : BS Information Technology @ TUP Manila (2025 – Present)
 
 <!-- WORKING_ON:START -->
 - Building **AI Resume Analyzer** (React, TypeScript, Vite) for LLM-powered resume scoring and ATS feedback.
-- Maintaining **Garcia HomeLab** (Ubuntu Server 24.04 LTS, Docker, Gitea, AdGuard, UFW, SMB).
+- Maintaining **HomeLab** (Ubuntu Server 24.04 LTS, Docker, Gitea, AdGuard, UFW, SMB).
 - Developing **PanataanPH** — hackathon directory for Philippine relief drives using FastAPI, PaddleOCR, and Ollama.
 - Serving as **Cybersecurity Lead** at Google Developer Group on Campus — TUP Manila & **QA Engineer** at DEVCON Manila.
 - Refining personal developer **webfolios** and C / web mini-projects (**Skybound**, **CPS Test**, **Random Password Generator**).
@@ -149,4 +148,4 @@ edu   : BS Information Technology @ TUP Manila (2025 – Present)
 
 <p align="center"><sub><code>while (!done) { build(); }</code></sub></p>
 
-<p align="center"><sub>Jazzpher Garcia (daschundchilde) · <a href="https://www.gitskins.com/readme-generator?template=community-cyberpunk-purple-mlgp">Cyberpunk purple</a> template by <a href="https://www.gitskins.com/creators/GeneralKaos666">@GeneralKaos666</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=daschundchilde">GitSkins</a></sub></p>
+<p align="center"><sub>daschundchilde · <a href="https://www.gitskins.com/readme-generator?template=community-cyberpunk-purple-mlgp">Cyberpunk purple</a> template by <a href="https://www.gitskins.com/creators/GeneralKaos666">@GeneralKaos666</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=daschundchilde">GitSkins</a></sub></p>
