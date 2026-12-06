@@ -106,6 +106,7 @@ edu   : BS Information Technology @ TUP Manila (2025 – Present)
 
     <img src="https://github-stats-extended.vercel.app/api?username=daschundchilde&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&title_color=A855F7&icon_color=FF2E97&text_color=c9d1d9&bg_color=0D1117#gh-dark-mode-only" alt="daschundchilde's GitHub stats" width="48%" />
   </a>
+  </p>
 
   <p align="center">
   <a align href="https://github.com/daschundchilde">
