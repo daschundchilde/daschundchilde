@@ -103,29 +103,25 @@ edu   : BS Information Technology @ TUP Manila (2025 – Present)
 
 <p align="center">
   <a href="https://github.com/daschundchilde">
-    <img src="https://github-stats-extended.vercel.app/api?username=daschundchilde&show_icons=true&theme=default&hide_border=true&rank_icon=github&title_color=A855F7&icon_color=FF2E97&text_color=24292f&bg_color=ffffff#gh-light-mode-only" alt="daschundchilde's GitHub stats" width="48%" />
+
     <img src="https://github-stats-extended.vercel.app/api?username=daschundchilde&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&title_color=A855F7&icon_color=FF2E97&text_color=c9d1d9&bg_color=0D1117#gh-dark-mode-only" alt="daschundchilde's GitHub stats" width="48%" />
   </a>
+
   <a href="https://github.com/daschundchilde">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=daschundchilde&layout=compact&theme=default&hide_border=true&langs_count=8&title_color=A855F7&text_color=24292f&bg_color=ffffff#gh-light-mode-only" alt="Top Languages" width="48%" />
     <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=daschundchilde&layout=compact&theme=github_dark&hide_border=true&langs_count=8&title_color=A855F7&text_color=c9d1d9&bg_color=0D1117#gh-dark-mode-only" alt="Top Languages" width="48%" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=daschundchilde&hide_border=true&background=ffffff&ring=B026FF&fire=FF2E97&currStreakNum=7C3AED&currStreakLabel=A855F7&sideNums=24292f&sideLabels=A855F7&dates=57606a#gh-light-mode-only" alt="GitHub Streak" width="97%" />
   <img src="https://streak-stats.demolab.com/?user=daschundchilde&hide_border=true&background=0D1117&ring=B026FF&fire=FF2E97&currStreakNum=00E5FF&currStreakLabel=A855F7&sideNums=c9d1d9&sideLabels=A855F7&dates=8b949e#gh-dark-mode-only" alt="GitHub Streak" width="97%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=daschundchilde&theme=default#gh-light-mode-only" alt="Contribution and language summary" width="97%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=daschundchilde&theme=github_dark#gh-dark-mode-only" alt="Contribution and language summary" width="97%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daschundchilde&theme=default#gh-light-mode-only" alt="Repositories per language" width="48%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daschundchilde&theme=github_dark#gh-dark-mode-only" alt="Repositories per language" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=daschundchilde&theme=default&utcOffset=8#gh-light-mode-only" alt="Productive time of day" width="48%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=daschundchilde&theme=github_dark&utcOffset=8#gh-dark-mode-only" alt="Productive time of day" width="48%" />
 </p>
 
@@ -134,8 +130,8 @@ edu   : BS Information Technology @ TUP Manila (2025 – Present)
 ## `06 // CONTRIBUTIONS`
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=daschundchilde"><img src="https://www.gitskins.com/api/section/heatmap?username=daschundchilde&theme=github-dark&mode=dark" alt="Contribution snake animation (dark)" width="100%" /></a>
-  <img src="https://www.gitskins.com/api/section/heatmap?username=daschundchilde&theme=github-dark&mode=dark" alt="Contribution snake animation (light)" width="100%" />
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=daschundchilde">
+    <img src="https://www.gitskins.com/api/section/heatmap?username=daschundchilde&theme=github-dark&mode=dark" alt="Contribution snake animation (dark)" width="100%" /></a>
 </p>
 
 <p align="center"><sub><!----></sub></p>
@@ -148,4 +144,4 @@ edu   : BS Information Technology @ TUP Manila (2025 – Present)
 
 <p align="center"><sub><code>while (!done) { build(); }</code></sub></p>
 
-<p align="center"><sub>daschundchilde ·>
+<p align="center"><sub>daschundchilde</sub></p>
