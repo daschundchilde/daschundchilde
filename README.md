@@ -148,4 +148,4 @@ edu   : BS Information Technology @ TUP Manila (2025 – Present)
 
 <p align="center"><sub><code>while (!done) { build(); }</code></sub></p>
 
-<p align="center"><sub>daschundchilde · <a href="https://www.gitskins.com/readme-generator?template=community-cyberpunk-purple-mlgp">Cyberpunk purple</a> template by <a href="https://www.gitskins.com/creators/GeneralKaos666">@GeneralKaos666</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=daschundchilde">GitSkins</a></sub></p>
+<p align="center"><sub>daschundchilde ·>
