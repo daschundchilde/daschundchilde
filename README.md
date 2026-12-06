@@ -1,70 +1,74 @@
 <!---->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Hi!+I'm+daschundchilde+%F0%9F%91%8B" alt="Android & Mobile App Developer, KDE Plasma Desktop Themer, Terminal & Shell Enthusiast, Git & Open Source Builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Hi!+I'm+Jazzpher+Garcia+%F0%9F%91%8B" alt="Full-Stack Developer, Homelab Administrator, Cybersecurity Enthusiast, BSIT Student" />
 </p>
 
 <p align="center">
   <a href="https://github.com/daschundchilde?tab=followers"><img src="https://img.shields.io/github/followers/daschundchilde?color=B026FF&label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=black" alt="GitHub followers" /></a>
-  <a href="https://github.com/daschundchilde"><img src="https://img.shields.io/badge/WEBSITE-yoursite.dev-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website: yoursite.dev" /></a>
+  <a href="https://www.linkedin.com/in/jazzpher-garcia-6598b73a8/"><img src="https://img.shields.io/badge/LINKEDIN-Jazzpher%20Garcia-00E5FF?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn: Jazzpher Garcia" /></a>
   <img src="https://img.shields.io/badge/STATUS-BUILDING-FF2E97?style=for-the-badge&logo=statuspage&logoColor=black" alt="Status: building" />
 </p>
 
-> <em>✏️ A one-line intro about you.</em>
+> BSIT student at TUP Manila — I build full-stack projects, manage servers (homelab), and have hands-on cybersecurity skills.
 
 ---
 
 ## `01 // ABOUT`
 
 ```console
-┌──(kaos㉿termux)-[~]
+┌──(schund㉿fedora)-[~]
 └─$ whoami
-dzzfy  ·  daschundchilde
+dzzfy  ·  daschundchilde  ·  Manila, Philippines (PHT · UTC+8)
 
-┌──(kaos㉿termux)-[~]
+┌──(schund㉿garciahomelab)-[~]
 └─$ cat stack
-build : Android apps · Kotlin + Jetpack Compose
-theme : KDE Plasma · QML · Aero and Vista
-shell : Zsh + Zinit + Termux, no root
-rule  : ship it, then polish it
+build : Full-stack web · React + TypeScript + Vite + FastAPI
+infra : HomeLab · Debian Server + Docker + Linux + Bash
+sec   : Cybersecurity · UFW + SSH + AdGuard + QA
+edu   : BS Information Technology @ TUP Manila (2025 – Present)
 
-┌──(kaos㉿termux)-[~]
+┌──(schund㉿garciahomelab)-[~]
 └─$ uptime
-up since 2024 · 72 public repos
+<!-- public repo count and start year missing -->
 ```
 
 ---
 
 ## `02 // TECH_STACK`
 
-### `// ANDROID_MOBILE`
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-B026FF?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-FF2E97?style=for-the-badge&logo=flutter&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-00E5FF?style=for-the-badge&logo=dart&logoColor=black)
-![Material 3](https://img.shields.io/badge/Material%203-B026FF?style=for-the-badge&logo=materialdesign&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-00E5FF?style=for-the-badge&logo=gradle&logoColor=black)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-7C3AED?style=for-the-badge&logo=androidstudio&logoColor=white)
-
 ### `// LANGUAGES`
-![Kotlin](https://img.shields.io/badge/Kotlin-B026FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![QML](https://img.shields.io/badge/QML-00E5FF?style=for-the-badge&logo=qt&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-FF2E97?style=for-the-badge&logo=cplusplus&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-7C3AED?style=for-the-badge&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00E5FF?style=for-the-badge&logo=go&logoColor=black)
-![Python](https://img.shields.io/badge/Python-B026FF?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-A855F7?style=for-the-badge&logo=typescript&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-00E5FF?style=for-the-badge&logo=lua&logoColor=black)
-![Shell](https://img.shields.io/badge/Shell-FF2E97?style=for-the-badge&logo=gnubash&logoColor=black)
-![Zsh](https://img.shields.io/badge/Zsh-B026FF?style=for-the-badge&logo=zsh&logoColor=white)
-![Git](https://img.shields.io/badge/Git-FF2E97?style=for-the-badge&logo=git&logoColor=black)
 
-### `// TOOLS_PLATFORMS`
-![Neovim](https://img.shields.io/badge/Neovim-00E5FF?style=for-the-badge&logo=neovim&logoColor=black)
-![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-B026FF?style=for-the-badge&logo=kde&logoColor=white)
-![Termux](https://img.shields.io/badge/Termux-7C3AED?style=for-the-badge&logo=android&logoColor=white)
+![C](https://img.shields.io/badge/C-00E5FF?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-FF2E97?style=for-the-badge&logo=cplusplus&logoColor=black)
+![Python](https://img.shields.io/badge/Python-B026FF?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-00E5FF?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-A855F7?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-FF2E97?style=for-the-badge&logo=openjdk&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-B026FF?style=for-the-badge&logo=gnubash&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-00E5FF?style=for-the-badge&logo=lua&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-FF2E97?style=for-the-badge&logo=html5&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-7C3AED?style=for-the-badge&logo=css3&logoColor=white)
+
+### `// WEB_AND_FRAMEWORKS`
+
+![React](https://img.shields.io/badge/React-00E5FF?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-B026FF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-00E5FF?style=for-the-badge&logo=tailwindcss&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-FF2E97?style=for-the-badge&logo=fastapi&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-7C3AED?style=for-the-badge&logo=sqlite&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-B026FF?style=for-the-badge&logo=ollama&logoColor=white)
+
+### `// TOOLS_AND_HOMELAB`
+
 ![Linux](https://img.shields.io/badge/Linux-00E5FF?style=for-the-badge&logo=linux&logoColor=black)
-![CMake](https://img.shields.io/badge/CMake-FF2E97?style=for-the-badge&logo=cmake&logoColor=black)
-![Qt](https://img.shields.io/badge/Qt-B026FF?style=for-the-badge&logo=qt&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu%20Server-FF2E97?style=for-the-badge&logo=ubuntu&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-00E5FF?style=for-the-badge&logo=docker&logoColor=black)
+![Git](https://img.shields.io/badge/Git-FF2E97?style=for-the-badge&logo=git&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-B026FF?style=for-the-badge&logo=github&logoColor=white)
+![Gitea](https://img.shields.io/badge/Gitea-7C3AED?style=for-the-badge&logo=gitea&logoColor=white)
+![AdGuard](https://img.shields.io/badge/AdGuard-00E5FF?style=for-the-badge&logo=adguard&logoColor=black)
+![Figma](https://img.shields.io/badge/Figma-B026FF?style=for-the-badge&logo=figma&logoColor=white)
 
 ---
 
@@ -72,28 +76,27 @@ up since 2024 · 72 public repos
 
 | # | Project | What it does | Stack | Stars |
 | :-: | :--- | :--- | :---: | :---: |
-| 1 | **[flutter-for-termux](https://github.com/daschundchilde?tab=repositories)** | Run Flutter on Termux, stable channel · fork of [yamsergey/yamsergey.termux.flutter](https://github.com/yamsergey/yamsergey.termux.flutter), builds Flutter 3.50.1 | Python | <!----> |
-| 2 | **[androidstudio-for-termux](https://github.com/daschundchilde?tab=repositories)** | Android Studio tooling that runs on-device in Termux | Shell | <!----> |
-| 3 | **[SetEditPlus](https://github.com/daschundchilde?tab=repositories)** | Buildable SetEdit · fork of [kerneldroid/SetEditPlus](https://github.com/kerneldroid/SetEditPlus), 3 commits ahead | Kotlin | <!----> |
-| 4 | **[OmniRoute](https://github.com/daschundchilde?tab=repositories)** | Free AI gateway: one endpoint, MCP and A2A · fork of [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute), 5 commits ahead, now far behind upstream | TypeScript | <!----> |
-| 5 | **[VidSync](https://github.com/daschundchilde?tab=repositories)** | Download video from a link · fork of [itsvks19/VidSync](https://github.com/itsvks19/VidSync), 3 commits ahead | Kotlin | <!----> |
-| 6 | **[pdx-bus-tracker](https://github.com/daschundchilde?tab=repositories)** | TriMet arrivals for Android | Kotlin | <!----> |
-| 7 | **[ghost-rain](https://github.com/daschundchilde?tab=repositories)** | Matrix rain wallpaper with a system HUD | Kotlin | <!----> |
-| 8 | **[termux-adb](https://github.com/daschundchilde?tab=repositories)** | ADB and Fastboot in Termux, no root · fork of [rianprei/termux-adb](https://github.com/rianprei/termux-adb), 8 commits ahead | Shell | <!----> |
-| 9 | **[termux-aerotheme-plasma](https://github.com/daschundchilde?tab=repositories)** | Windows 7 Aero for KDE Plasma 6, running natively on Android | QML | <!----> |
+| 1 | **[PanataanPH](https://github.com/strob3/panataanph-hackathon-2026)** | Verified directory of Philippine relief drives with local AI document extraction (PaddleOCR + Ollama) | React · FastAPI · Python | <!----> |
+| 2 | **AI Resume Analyzer** | Web application that analyzes resumes using LLMs for ATS compatibility, scoring, and improvements | React · TypeScript · Vite | <!----> |
+| 3 | **Skybound** | 2D platformer game built in C using Raylib | C · Raylib | <!----> |
+| 4 | **[CPS Test](https://testyourclicks.netlify.app/)** | Web app to test your clicks-per-second speed | HTML · CSS · JS | <!----> |
+| 5 | **Random Password Generator** | Browser-based random password generator | HTML · CSS · JS | <!----> |
+| 6 | **[Math Roulette](https://github.com/daschundchilde/MATH-ROULETTE)** | Terminal-based C++ math quiz game | C++ | <!----> |
+| 7 | **[School Record System](https://github.com/daschundchilde/SCHOOL-RECORD-SYSTEM)** | Terminal-based C++ student record system | C++ | <!----> |
+| 8 | **HomeLab Server** | Self-hosted Ubuntu Server 24.04 NAS, media, and private Git platform | Linux · Docker · Bash | <!----> |
 
 ---
 
 ## `04 // CURRENTLY_WORKING_ON`
 
 <!-- WORKING_ON:START -->
-- <em>✏️ What you built and why it matters.</em>
-- <em>✏️ What you built and why it matters.</em>
-- <em>✏️ What you built and why it matters.</em>
-- <em>✏️ What you built and why it matters.</em>
-- <em>✏️ What you built and why it matters.</em>
+- Building **AI Resume Analyzer** (React, TypeScript, Vite) for LLM-powered resume scoring and ATS feedback.
+- Maintaining **Garcia HomeLab** (Ubuntu Server 24.04 LTS, Docker, Gitea, AdGuard, UFW, SMB).
+- Developing **PanataanPH** — hackathon directory for Philippine relief drives using FastAPI, PaddleOCR, and Ollama.
+- Serving as **Cybersecurity Lead** at Google Developer Group on Campus — TUP Manila & **QA Engineer** at DEVCON Manila.
+- Refining personal developer **webfolios** and C / web mini-projects (**Skybound**, **CPS Test**, **Random Password Generator**).
 <!-- WORKING_ON:END -->
-<sub><em>✏️ What you built and why it matters.</em></sub>
+<sub><!----></sub>
 
 ---
 
@@ -123,8 +126,8 @@ up since 2024 · 72 public repos
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daschundchilde&theme=default#gh-light-mode-only" alt="Repositories per language" width="48%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daschundchilde&theme=github_dark#gh-dark-mode-only" alt="Repositories per language" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=daschundchilde&theme=default&utcOffset=-8#gh-light-mode-only" alt="Productive time of day" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=daschundchilde&theme=github_dark&utcOffset=-8#gh-dark-mode-only" alt="Productive time of day" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=daschundchilde&theme=default&utcOffset=8#gh-light-mode-only" alt="Productive time of day" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=daschundchilde&theme=github_dark&utcOffset=8#gh-dark-mode-only" alt="Productive time of day" width="48%" />
 </p>
 
 ---
@@ -136,7 +139,7 @@ up since 2024 · 72 public repos
   <img src="https://www.gitskins.com/api/section/heatmap?username=daschundchilde&theme=github-dark&mode=dark" alt="Contribution snake animation (light)" width="100%" />
 </p>
 
-<p align="center"><sub><em>✏️ Say this in your own words.</em> <!----></sub></p>
+<p align="center"><sub><!----></sub></p>
 
 ---
 
@@ -146,4 +149,4 @@ up since 2024 · 72 public repos
 
 <p align="center"><sub><code>while (!done) { build(); }</code></sub></p>
 
-<p align="center"><sub>dzzfy · <a href="https://www.gitskins.com/readme-generator?template=community-cyberpunk-purple-mlgp">Cyberpunk purple</a> template by <a href="https://www.gitskins.com/creators/GeneralKaos666">@GeneralKaos666</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=daschundchilde">GitSkins</a></sub></p>
+<p align="center"><sub>Jazzpher Garcia (daschundchilde) · <a href="https://www.gitskins.com/readme-generator?template=community-cyberpunk-purple-mlgp">Cyberpunk purple</a> template by <a href="https://www.gitskins.com/creators/GeneralKaos666">@GeneralKaos666</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=daschundchilde">GitSkins</a></sub></p>
