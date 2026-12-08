@@ -151,22 +151,9 @@
   </picture>
 </p>
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daschundchilde&theme=github_dark" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daschundchilde&theme=default" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daschundchilde&theme=github_dark" alt="Repositories per language" width="48.5%" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=daschundchilde&theme=github_dark&utcOffset=8" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=daschundchilde&theme=default&utcOffset=8" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=daschundchilde&theme=github_dark&utcOffset=8" alt="Productive time of day (UTC+8)" width="48.5%" /></picture>
-</p>
-
 ---
 
 ## `06 // CONTRIBUTIONS`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=daschundchilde&bg_color=0D1117&color=C4B5FD&line=00E5FF&point=FF2E97&area=true&area_color=B026FF&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=daschundchilde&bg_color=ffffff&color=6D28D9&line=7C3AED&point=FF2E97&area=true&area_color=C4B5FD&hide_border=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=daschundchilde&bg_color=0D1117&color=C4B5FD&line=00E5FF&point=FF2E97&area=true&area_color=B026FF&hide_border=true" alt="daschundchilde's contribution activity graph" width="98%" />
-  </picture>
-</p>
 
 <p align="center">
   <picture>
