@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="100%" role="img" aria-label="Footer banner: while (!done) { build(); }">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#B026FF" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#FF2E97" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E97" />
+      <stop offset="50%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#00E5FF" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="110" rx="14" fill="#0B0E14" stroke="#26183D" stroke-width="1.2" />
+  <path d="M 0 65 Q 300 15 600 58 T 1200 45 L 1200 110 L 0 110 Z" fill="url(#waveGrad1)" />
+  <path d="M 0 78 Q 320 38 640 76 T 1200 62" fill="none" stroke="url(#waveGrad2)" stroke-width="2" stroke-opacity="0.8" />
+
+  <text x="600" y="48" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#E9D5FF">
+    <tspan fill="#FF2E97">while</tspan> (<tspan fill="#00E5FF">!done</tspan>) { <tspan fill="#D8B4FE">build</tspan>(); }
+  </text>
+  <text x="600" y="84" text-anchor="middle" class="mono" font-size="11.5" fill="#94A3B8" letter-spacing="1.2">
+    DASCHUNDCHILDE // SHIP IT, HARDEN IT, SELF-HOST IT
+  </text>
+</svg>
