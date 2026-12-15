@@ -3,25 +3,25 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light.svg" />
-      <img src="./assets/hero-banner-dark.svg" alt="Jazzpher Garcia (daschundchilde) — IT Student, Linux Homelab, Full-Stack & QA" width="100%" />
+      <img src="./assets/hero-banner-dark.svg" alt="daschundchilde (@dzzfy) — Full-Stack Developer, Linux Homelab Admin, Cybersecurity & QA" width="100%" />
     </picture>
   </a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=900&color=E5E5E5&center=true&vcenter=true&width=780&lines=Linux+Homelab+Admin+%C2%B7+Debian+%2B+Ubuntu+%2B+Docker+%2B+Tailscale;Full-Stack+Web+Developer+%C2%B7+React+%2B+TypeScript+%2B+FastAPI;Automated+QA+%26+Solutions+Engineering+%C2%B7+C%23+%2B+Selenium+%2B+Gauge;Cybersecurity+Lead+%40+GDG+on+Campus+%C2%B7+QA+Engineer+%40+DEVCON+Manila;BSIT+Student+%40+TUP+Manila+%C2%B7+dzfy.dev" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=900&color=0F0F0F&center=true&vcenter=true&width=780&lines=Linux+Homelab+Admin+%C2%B7+Debian+%2B+Ubuntu+%2B+Docker+%2B+Tailscale;Full-Stack+Web+Developer+%C2%B7+React+%2B+TypeScript+%2B+FastAPI;Automated+QA+%26+Solutions+Engineering+%C2%B7+C%23+%2B+Selenium+%2B+Gauge;Cybersecurity+Lead+%40+GDG+on+Campus+%C2%B7+QA+Engineer+%40+DEVCON+Manila;BSIT+Student+%40+TUP+Manila+%C2%B7+dzfy.dev" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=900&color=E5E5E5&center=true&vcenter=true&width=780&lines=Linux+Homelab+Admin+%C2%B7+Debian+%2B+Ubuntu+%2B+Docker+%2B+Tailscale;Full-Stack+Web+Developer+%C2%B7+React+%2B+TypeScript+%2B+FastAPI;Automated+QA+%26+Solutions+Engineering+%C2%B7+C%23+%2B+Selenium+%2B+Gauge;Cybersecurity+Lead+%40+GDG+on+Campus+%C2%B7+QA+Engineer+%40+DEVCON+Manila;BSIT+Student+%40+TUP+Manila+%C2%B7+dzfy.dev" alt="Roles: Linux Homelab Admin, Full-Stack Web Developer, Automated QA & Solutions Engineering, Cybersecurity Lead @ GDG on Campus, QA Engineer @ DEVCON Manila, BSIT Student @ TUP Manila" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=900&color=E5E5E5&center=true&vcenter=true&width=760&lines=Full-Stack+Web+Developer+%C2%B7+React+%2B+TypeScript+%2B+FastAPI;HomeLab+%26+Linux+SysAdmin+%C2%B7+Debian+%2B+Ubuntu+%2B+Fedora+%2B+Docker;Cybersecurity+Lead+%40+GDGoC+TUP+Manila;QA+Engineer+%40+DEVCON+Manila;BSIT+Student+%40+TUP+Manila+%C2%B7+dzfy.dev" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=900&color=0F0F0F&center=true&vcenter=true&width=760&lines=Full-Stack+Web+Developer+%C2%B7+React+%2B+TypeScript+%2B+FastAPI;HomeLab+%26+Linux+SysAdmin+%C2%B7+Debian+%2B+Ubuntu+%2B+Fedora+%2B+Docker;Cybersecurity+Lead+%40+GDGoC+TUP+Manila;QA+Engineer+%40+DEVCON+Manila;BSIT+Student+%40+TUP+Manila+%C2%B7+dzfy.dev" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=900&color=E5E5E5&center=true&vcenter=true&width=760&lines=Full-Stack+Web+Developer+%C2%B7+React+%2B+TypeScript+%2B+FastAPI;HomeLab+%26+Linux+SysAdmin+%C2%B7+Debian+%2B+Ubuntu+%2B+Fedora+%2B+Docker;Cybersecurity+Lead+%40+GDGoC+TUP+Manila;QA+Engineer+%40+DEVCON+Manila;BSIT+Student+%40+TUP+Manila+%C2%B7+dzfy.dev" alt="Roles: Full-Stack Web Developer, HomeLab & Linux SysAdmin, Cybersecurity Lead @ GDGoC TUP Manila, QA Engineer @ DEVCON Manila, BSIT Student @ TUP Manila" />
   </picture>
 </p>
 
 <p align="center">
   <a href="https://dzfy.dev"><img src="https://img.shields.io/badge/PORTFOLIO-dzfy.dev-F5F5F5?style=flat-square&labelColor=0A0A0A&logo=vercel&logoColor=F5F5F5" alt="Portfolio: dzfy.dev" /></a>
-  <a href="https://www.linkedin.com/in/jazzpher-garcia-6598b73a8"><img src="https://img.shields.io/badge/LINKEDIN-JAZZPHER_GARCIA-141414?style=flat-square&labelColor=0A0A0A" alt="LinkedIn: Jazzpher Garcia" /></a>
-  <a href="https://dzfy.dev/RESUME2026.pdf"><img src="https://img.shields.io/badge/RESUME-PDF-141414?style=flat-square&labelColor=0A0A0A" alt="Resume PDF" /></a>
-  <a href="mailto:dzfydevme@gmail.com"><img src="https://img.shields.io/badge/EMAIL-dzfydevme%40gmail.com-141414?style=flat-square&labelColor=0A0A0A&logo=gmail&logoColor=F5F5F5" alt="Email: dzfydevme@gmail.com" /></a>
   <a href="https://github.com/daschundchilde?tab=followers"><img src="https://img.shields.io/github/followers/daschundchilde?style=flat-square&label=FOLLOWERS&color=141414&labelColor=0A0A0A&logo=github&logoColor=F5F5F5" alt="GitHub Followers" /></a>
+  <img src="https://img.shields.io/badge/GDGoC_TUP_MANILA-CYBERSEC_LEAD-141414?style=flat-square&labelColor=0A0A0A&logo=google&logoColor=F5F5F5" alt="GDGoC TUP Manila: Cybersecurity Lead" />
+  <img src="https://img.shields.io/badge/DEVCON_MANILA-QA_ENGINEER-141414?style=flat-square&labelColor=0A0A0A" alt="DEVCON Manila: QA Engineer" />
+  <img src="https://img.shields.io/badge/STATUS-BUILDING-141414?style=flat-square&labelColor=0A0A0A&logo=statuspage&logoColor=F5F5F5" alt="Status: Building" />
 </p>
 
 ---
@@ -33,72 +33,18 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/about-terminal-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/about-terminal-light.svg" />
-      <img src="./assets/about-terminal-dark.svg" alt="Terminal profile for Jazzpher Garcia (daschundchilde)" width="100%" />
+      <img src="./assets/about-terminal-dark.svg" alt="Terminal profile for daschundchilde (dzzfy)" width="100%" />
     </picture>
   </a>
 </p>
 
-> Information Technology student at **Technological University of the Philippines** focused on Linux homelab administration, full-stack web engineering, and automated QA.
->
-> Outside coursework, I maintain hardened Debian and Ubuntu servers, ship full-stack applications like **Panataan PH**, build native C projects like the Raylib 2D platformer **Skybound**, and contribute to the local tech community as Cybersecurity Lead at **GDG on Campus** and QA Engineer at **DEVCON Manila**. Full portfolio at **[dzfy.dev](https://dzfy.dev)**.
+> **BSIT student at TUP Manila** focused on Linux homelab administration, shipping practical **full-stack applications**, and applying hands-on **cybersecurity & automated QA** practices. Portfolio at **[dzfy.dev](https://dzfy.dev)**.
 
 ---
 
-## `~/ Work Experience`
+## `~/ Tech Stack`
 
-| Period | Role & Organization | Summary |
-| :--- | :--- | :--- |
-| `JUN—DEC 2026` | **Confidential & Co-Management Corporation**<br/><sub>Solutions Engineer Intern · Manila, Philippines</sub> | Served as a courseware developer designing technical courses and hands-on lab modules; utilized `C#`, `Selenium`, and `Gauge` within `Jenkins` CI/CD pipelines to build automation coursework; configured cross-platform terminal-based `.NET` setups and packages for lab exercises; used `Postman` and `SSMS` to author API testing and database querying lessons; designed technical presentations and decks for course delivery.<br/><sub>`C#` · `SELENIUM` · `GAUGE` · `JENKINS` · `.NET` · `POSTMAN` · `SSMS`</sub> |
-
----
-
-## `~/ Projects`
-
-| Period | Project | Summary |
-| :--- | :--- | :--- |
-| `DEC 2026` | **Home Lab — Debian Server** | Designed and maintained a headless Debian homelab orchestrating Nextcloud, Immich, Jellyfin, and AdGuard Home via Docker Compose behind Tailscale VPN, NFTables, and Fail2ban.<br/><sub>`DEBIAN` · `DOCKER COMPOSE` · `TAILSCALE` · `NFTABLES` · `FAIL2BAN`</sub> |
-| `OCT 2026` | **[Panataan PH](https://github.com/strob3/panataanph-hackathon-2026)** | Developed a verified directory of Philippine relief drives using React, FastAPI, and local AI document extraction powered by PaddleOCR and Ollama.<br/><sub>`REACT` · `FASTAPI` · `PADDLEOCR` · `OLLAMA`</sub> |
-| `JUL 2026` | **Home Lab — Ubuntu Server** | Built an Ubuntu Server homelab hosting self-hosted services via CasaOS and Docker—including Gitea, Immich, and Jellyfin—with SMB networking and fortified LAN security.<br/><sub>`UBUNTU` · `DOCKER` · `CASAOS` · `GITEA` · `SMB`</sub> |
-| `JAN 2026` | **Rofi Application Launcher** | Customized a personal minimalist GUI launcher for open-source Linux applications and authored automation scripts for cross-distro OS compatibility.<br/><sub>`LINUX` · `ROFI` · `BASH` · `AUTOMATION`</sub> |
-| `DEC 2025` | **[Skybound](https://github.com/daschundchilde/skybound)** | Developed and optimized a 2D platformer game from scratch in C using Raylib.<br/><sub>`C` · `RAYLIB` · `2D GAME`</sub> |
-
----
-
-## `~/ Leadership & Activities`
-
-| Period | Organization & Role | Focus |
-| :--- | :--- | :--- |
-| `2026—NOW` | **Google Developer Groups on Campus**<br/><sub>Cybersecurity Lead</sub> | Leading campus cybersecurity initiatives, technical workshops, and defensive engineering sessions. |
-| `2026—NOW` | **DEVCON Manila Technology Office**<br/><sub>QA Engineer</sub> | Performing pre-release quality assurance testing and structured defect tracking for community engineering releases. |
-| `2026—NOW` | **AWS Student Builder Group Hugo**<br/><sub>Chief Information Officer</sub> | Authoring technical community communications and coordinating cross-functional student builder tasks. |
-| `2025—26` | **College of Science Student Council (TUP)**<br/><sub>Associate Secretariat</sub> | Managed administrative documentation, council records, and official public materials. |
-| `2025—26` | **Google Developer Groups**<br/><sub>UI/UX</sub> | Designed and prototyped clean web and product interfaces using Figma. |
-
----
-
-## `~/ Education & Credentials`
-
-### `~/ Education`
-
-| Period | Institution | Program & Coursework |
-| :--- | :--- | :--- |
-| `2025—NOW` | **Technological University of the Philippines**<br/><sub>Manila, Philippines</sub> | **Bachelor of Science in Information Technology**<br/><sub>Coursework: Computer Programming, Discrete Structures, Human-Computer Interaction, Data Structures & Algorithms, Object-Oriented Programming, Platform Technologies, and Computer Architecture.</sub> |
-| `2023—2025` | **Parañaque Science High School**<br/><sub>Parañaque, Philippines</sub> | **Science, Technology, Engineering, and Mathematics (STEM)** |
-
-### `~/ Certificates & Competitions`
-
-| Badge | Title | Details |
-| :--- | :--- | :--- |
-| `RANK 25/130` | **CyberPH Packet Capture CTF** | Placed 25th out of 130 competitors in network packet analysis and capture-the-flag forensics. |
-| `PRESENTER` | **6th National Research Conference** | Selected and presented technical research at the national conference. |
-| `HACKATHON` | **Appbuilder PH** | Hackathon participant building rapid prototypes under time constraints. |
-| `CERTIFIED` | **UP ITDC — Introduction to AI & Machine Learning** | Completed foundational artificial intelligence and machine learning coursework. |
-
----
-
-## `~/ Stack & Tooling`
-
-### `~/ Stack/Languages`
+### `~/ Tech Stack/Languages`
 
 <p>
   <img src="https://img.shields.io/badge/C-141414?style=flat-square&logo=c&logoColor=F5F5F5" alt="C" />
@@ -113,7 +59,7 @@
   <img src="https://img.shields.io/badge/CSS3-141414?style=flat-square&logo=css&logoColor=F5F5F5" alt="CSS3" />
 </p>
 
-### `~/ Stack/Web & Frameworks`
+### `~/ Tech Stack/Web & Frameworks`
 
 <p>
   <img src="https://img.shields.io/badge/React-141414?style=flat-square&logo=react&logoColor=F5F5F5" alt="React" />
@@ -125,7 +71,7 @@
   <img src="https://img.shields.io/badge/Raylib-141414?style=flat-square&logo=raylib&logoColor=F5F5F5" alt="Raylib" />
 </p>
 
-### `~/ Stack/Systems & Homelab`
+### `~/ Tech Stack/Systems & Homelab`
 
 <p>
   <img src="https://img.shields.io/badge/Linux-141414?style=flat-square&logo=linux&logoColor=F5F5F5" alt="Linux" />
@@ -145,7 +91,7 @@
   <img src="https://img.shields.io/badge/Figma-141414?style=flat-square&logo=figma&logoColor=F5F5F5" alt="Figma" />
 </p>
 
-### `~/ Stack/Tools`
+### `~/ Tech Stack/Tools`
 
 <p>
   <img src="https://img.shields.io/badge/Kali_Linux-141414?style=flat-square&logo=kalilinux&logoColor=F5F5F5" alt="Kali Linux" />
@@ -156,6 +102,93 @@
   <img src="https://img.shields.io/badge/Holehe-141414?style=flat-square" alt="Holehe" />
   <img src="https://img.shields.io/badge/ExifTool-141414?style=flat-square" alt="ExifTool" />
 </p>
+
+---
+
+## `~/ Featured Projects`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Home Lab — Debian Server</h3>
+      <p>
+        <img src="https://img.shields.io/badge/INFRA-SELF--HOSTED-141414?style=flat-square&labelColor=0A0A0A" alt="Self-Hosted" />
+        <img src="https://img.shields.io/badge/DEC_2026-222222?style=flat-square" alt="Dec 2026" />
+      </p>
+      <p>Headless Debian homelab orchestrating Nextcloud, Immich, Jellyfin, and AdGuard Home via Docker Compose behind Tailscale VPN, NFTables, and Fail2ban.</p>
+      <p><sub><code>Debian</code> · <code>Docker Compose</code> · <code>Tailscale</code> · <code>NFTables</code> · <code>Fail2ban</code></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/strob3/panataanph-hackathon-2026">Panataan PH</a></h3>
+      <p>
+        <a href="https://github.com/strob3/panataanph-hackathon-2026"><img src="https://img.shields.io/github/stars/strob3/panataanph-hackathon-2026?style=flat-square&color=141414&labelColor=0A0A0A&logo=github&logoColor=F5F5F5" alt="GitHub Stars" /></a>
+        <img src="https://img.shields.io/badge/HACKATHON_2026-222222?style=flat-square" alt="Hackathon 2026" />
+      </p>
+      <p>Verified directory of Philippine relief drives using React, FastAPI, and local AI document extraction powered by PaddleOCR and Ollama.</p>
+      <p><sub><code>React</code> · <code>FastAPI</code> · <code>PaddleOCR</code> · <code>Ollama</code></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Home Lab — Ubuntu Server</h3>
+      <p>
+        <img src="https://img.shields.io/badge/INFRA-SELF--HOSTED-141414?style=flat-square&labelColor=0A0A0A" alt="Self-Hosted" />
+        <img src="https://img.shields.io/badge/JUL_2026-222222?style=flat-square" alt="Jul 2026" />
+      </p>
+      <p>Ubuntu Server homelab hosting self-hosted services via CasaOS and Docker—including Gitea, Immich, and Jellyfin—with SMB networking and fortified LAN security.</p>
+      <p><sub><code>Ubuntu</code> · <code>Docker</code> · <code>CasaOS</code> · <code>Gitea</code> · <code>SMB</code></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Rofi Application Launcher</h3>
+      <p>
+        <img src="https://img.shields.io/badge/LINUX-AUTOMATION-141414?style=flat-square&labelColor=0A0A0A" alt="Linux Automation" />
+        <img src="https://img.shields.io/badge/JAN_2026-222222?style=flat-square" alt="Jan 2026" />
+      </p>
+      <p>Customized personal minimalist GUI launcher for open-source Linux applications with automation scripts for cross-distro OS compatibility.</p>
+      <p><sub><code>Linux</code> · <code>Rofi</code> · <code>Bash</code> · <code>Automation</code></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/daschundchilde/skybound">Skybound</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/GAME_DEV-NATIVE_C-141414?style=flat-square&labelColor=0A0A0A" alt="Native C Game" />
+        <img src="https://img.shields.io/badge/DEC_2025-222222?style=flat-square" alt="Dec 2025" />
+      </p>
+      <p>2D platformer game developed and optimized from scratch in C using Raylib with custom movement physics, collision handling, and lightweight rendering.</p>
+      <p><sub><code>C</code> · <code>Raylib</code> · <code>2D Game</code></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>AI Resume Analyzer</h3>
+      <p>
+        <img src="https://img.shields.io/badge/STATUS-ACTIVE_BUILD-141414?style=flat-square&labelColor=0A0A0A" alt="Active Build" />
+      </p>
+      <p>LLM-powered web application that evaluates resumes for ATS compatibility, section scoring, and actionable rewrite suggestions.</p>
+      <p><sub><code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>LLM Integration</code></sub></p>
+    </td>
+  </tr>
+</table>
+
+### `~/ Mini Projects & Academic Builds`
+
+| Project | Description | Stack | Link / Status |
+| :--- | :--- | :---: | :---: |
+| **[CPS Test](https://testyourclicks.netlify.app/)** | Interactive browser benchmark to test clicks-per-second speed | `HTML` · `CSS` · `JS` | [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-141414?style=flat-square&logo=netlify&logoColor=F5F5F5)](https://testyourclicks.netlify.app/) |
+| **Random Password Generator** | Browser-based password generator with customizable character sets | `HTML` · `CSS` · `JS` | ![Web Tool](https://img.shields.io/badge/WEB_TOOL-141414?style=flat-square) |
+| **[Math Roulette](https://github.com/daschundchilde/MATH-ROULETTE)** | Terminal-based C++ arithmetic & quiz game | `C++` | [![Repo](https://img.shields.io/github/stars/daschundchilde/MATH-ROULETTE?style=flat-square&label=REPO&color=141414&labelColor=0A0A0A&logo=github&logoColor=F5F5F5)](https://github.com/daschundchilde/MATH-ROULETTE) |
+| **[School Record System](https://github.com/daschundchilde/SCHOOL-RECORD-SYSTEM)** | CLI student record management system with CRUD workflows | `C++` | [![Repo](https://img.shields.io/github/stars/daschundchilde/SCHOOL-RECORD-SYSTEM?style=flat-square&label=REPO&color=141414&labelColor=0A0A0A&logo=github&logoColor=F5F5F5)](https://github.com/daschundchilde/SCHOOL-RECORD-SYSTEM) |
+
+---
+
+## `~/ Currently Working On`
+
+<!-- WORKING_ON:START -->
+- **HomeLab Infrastructure** — Maintaining and hardening headless **Debian** and **Ubuntu** servers (`Docker Compose`, `Tailscale`, `NFTables`, `Fail2ban`, `Nextcloud`, `Immich`, `Jellyfin`, `AdGuard Home`, `Gitea`, `SMB`).
+- **Panataan PH** — Refining local OCR + LLM verification pipelines (`React`, `FastAPI`, `PaddleOCR`, `Ollama`) for Philippine relief drives.
+- **AI Resume Analyzer** — Designing LLM evaluation prompts and React/TypeScript UI for ATS resume scoring and feedback.
+- **Linux Tooling & Native C** — Iterating on my **Rofi Application Launcher** (`Linux`, `Bash`) alongside **Skybound** (`C` / `Raylib`).
+- **Tech Community & Leadership** — Serving as **Cybersecurity Lead** at **GDGoC — TUP Manila** and **QA Engineer** at **DEVCON Manila**.
+<!-- WORKING_ON:END -->
 
 ---
 
@@ -193,7 +226,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-banner-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/footer-banner-light.svg" />
-      <img src="./assets/footer-banner-dark.svg" alt="while (!done) { build(); } — Jazzpher Garcia (dzfy.dev)" width="100%" />
+      <img src="./assets/footer-banner-dark.svg" alt="while (!done) { build(); } — daschundchilde (dzfy.dev)" width="100%" />
     </picture>
   </a>
 </p>
