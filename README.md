@@ -17,9 +17,9 @@
 </p>
 
 <p align="center">
-  <a href="https://dzfy.dev"><img src="https://img.shields.io/badge/PORTFOLIO-dzfy.dev-F5F5F5?style=flat-square&labelColor=0A0A0A&logo=vercel&logoColor=F5F5F5" alt="Portfolio: dzfy.dev" /></a>
-  <a href="https://discord.com/users/1046008086516727870"><img src="https://img.shields.io/badge/DISCORD-CONNECT-141414?style=flat-square&labelColor=0A0A0A&logo=discord&logoColor=F5F5F5" alt="Discord" /></a>
-  <a href="https://github.com/daschundchilde?tab=followers"><img src="https://img.shields.io/github/followers/daschundchilde?style=flat-square&label=FOLLOWERS&color=141414&labelColor=0A0A0A&logo=github&logoColor=F5F5F5" alt="GitHub Followers" /></a>
+  <a href="https://dzfy.dev"><img src="https://img.shields.io/badge/https%3A%2F%2Fdzfy.dev-F5F5F5?style=flat-square" alt="https://dzfy.dev" /></a>
+  <a href="https://github.com/daschundchilde"><img src="https://img.shields.io/badge/-141414?style=flat-square&logo=github&logoColor=F5F5F5" alt="GitHub" /></a>
+  <a href="https://discord.com/users/1046008086516727870"><img src="https://img.shields.io/badge/-141414?style=flat-square&logo=discord&logoColor=F5F5F5" alt="Discord" /></a>
   <img src="https://img.shields.io/badge/GDGoC_TUP_MANILA-CYBERSEC_LEAD-141414?style=flat-square&labelColor=0A0A0A&logo=google&logoColor=F5F5F5" alt="GDGoC TUP Manila: Cybersecurity Lead" />
   <img src="https://img.shields.io/badge/DEVCON_MANILA-QA_ENGINEER-141414?style=flat-square&labelColor=0A0A0A" alt="DEVCON Manila: QA Engineer" />
   <img src="https://img.shields.io/badge/STATUS-BUILDING-141414?style=flat-square&labelColor=0A0A0A&logo=statuspage&logoColor=F5F5F5" alt="Status: Building" />
