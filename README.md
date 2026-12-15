@@ -17,11 +17,15 @@
 </p>
 
 <p align="center">
-  <a href="https://dzfy.dev"><img src="https://img.shields.io/badge/https%3A%2F%2Fdzfy.dev-F5F5F5?style=flat-square" alt="https://dzfy.dev" /></a>
   <a href="https://github.com/daschundchilde"><img src="https://img.shields.io/badge/-141414?style=flat-square&logo=github&logoColor=F5F5F5" alt="GitHub" /></a>
   <a href="https://discord.com/users/1046008086516727870"><img src="https://img.shields.io/badge/-141414?style=flat-square&logo=discord&logoColor=F5F5F5" alt="Discord" /></a>
+  <br />
   <img src="https://img.shields.io/badge/GDGoC_TUP_MANILA-CYBERSEC_LEAD-141414?style=flat-square&labelColor=0A0A0A&logo=google&logoColor=F5F5F5" alt="GDGoC TUP Manila: Cybersecurity Lead" />
   <img src="https://img.shields.io/badge/DEVCON_MANILA-QA_ENGINEER-141414?style=flat-square&labelColor=0A0A0A" alt="DEVCON Manila: QA Engineer" />
+  <br />
+  <a href="https://dzfy.dev"><img src="https://img.shields.io/badge/https%3A%2F%2Fdzfy.dev-F5F5F5?style=flat-square" alt="https://dzfy.dev" /></a>
+  <a href="mailto:dzfydevme@gmail.com"><img src="https://img.shields.io/badge/dzfydevme%40gmail.com-141414?style=flat-square&logo=gmail&logoColor=F5F5F5" alt="dzfydevme@gmail.com" /></a>
+  <br />
   <img src="https://img.shields.io/badge/STATUS-BUILDING-141414?style=flat-square&labelColor=0A0A0A&logo=statuspage&logoColor=F5F5F5" alt="Status: Building" />
 </p>
 
