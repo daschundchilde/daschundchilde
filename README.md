@@ -164,12 +164,13 @@
       <p><sub><code>C</code> · <code>Raylib</code> · <code>2D Game</code></sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>AI Resume Analyzer</h3>
+      <h3><a href="https://analazyrr.vercel.app/">Analyzrr</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/STATUS-ACTIVE_BUILD-141414?style=flat-square&labelColor=0A0A0A" alt="Active Build" />
+        <a href="https://analazyrr.vercel.app/"><img src="https://img.shields.io/badge/LIVE_APP-VERCEL-141414?style=flat-square&labelColor=0A0A0A&logo=vercel&logoColor=F5F5F5" alt="Live App on Vercel" /></a>
+        <img src="https://img.shields.io/badge/DEC_2026-222222?style=flat-square" alt="Dec 2026" />
       </p>
-      <p>LLM-powered web application that evaluates resumes for ATS compatibility, section scoring, and actionable rewrite suggestions.</p>
-      <p><sub><code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>LLM Integration</code></sub></p>
+      <p>Stateless AI resume review web app that parses PDF and DOCX resumes in memory, scores sections with plain-English rewrite suggestions via Google Gemini, and exports updated PDF or DOCX files.</p>
+      <p><sub><code>Next.js</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Vercel AI SDK</code> · <code>Gemini</code></sub></p>
     </td>
   </tr>
 </table>
@@ -190,7 +191,7 @@
 <!-- WORKING_ON:START -->
 - **HomeLab Infrastructure** — Maintaining and hardening headless **Debian** and **Ubuntu** servers (`Docker Compose`, `Tailscale`, `NFTables`, `Fail2ban`, `Nextcloud`, `Immich`, `Jellyfin`, `AdGuard Home`, `Gitea`, `SMB`).
 - **Panataan PH** — Refining local OCR + LLM verification pipelines (`React`, `FastAPI`, `PaddleOCR`, `Ollama`) for Philippine relief drives.
-- **AI Resume Analyzer** — Designing LLM evaluation prompts and React/TypeScript UI for ATS resume scoring and feedback.
+- **[Analyzrr](https://analazyrr.vercel.app/)** — Iterating on a stateless AI resume review web app (`Next.js`, `TypeScript`, `Tailwind CSS`, `Vercel AI SDK`, `Gemini`) with in-memory PDF/DOCX parsing, section scoring, and formatted export.
 - **Linux Tooling & Native C** — Iterating on my **Rofi Application Launcher** (`Linux`, `Bash`) alongside **Skybound** (`C` / `Raylib`).
 - **Tech Community & Leadership** — Serving as **Cybersecurity Lead** at **GDGoC — TUP Manila** and **QA Engineer** at **DEVCON Manila**.
 <!-- WORKING_ON:END -->
@@ -198,11 +199,6 @@
 ---
 
 ## `~/ Stats`
-
-<p align="center">
-  <a href="https://github.com/daschundchilde"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=daschundchilde&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=false&border_color=222222&rank_icon=github&title_color=F5F5F5&icon_color=ACACAC&text_color=ACACAC&bg_color=0A0A0A" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=daschundchilde&show_icons=true&include_all_commits=true&theme=default&hide_border=false&border_color=E0E0E0&rank_icon=github&title_color=0F0F0F&icon_color=444444&text_color=444444&bg_color=F7F7F7" /><img src="https://github-stats-extended.vercel.app/api?username=daschundchilde&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=false&border_color=222222&rank_icon=github&title_color=F5F5F5&icon_color=ACACAC&text_color=ACACAC&bg_color=0A0A0A" alt="daschundchilde's GitHub stats" width="48.5%" /></picture></a>
-  <a href="https://github.com/daschundchilde"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=daschundchilde&layout=compact&theme=github_dark&hide_border=false&border_color=222222&langs_count=8&title_color=F5F5F5&text_color=ACACAC&bg_color=0A0A0A" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=daschundchilde&layout=compact&theme=default&hide_border=false&border_color=E0E0E0&langs_count=8&title_color=0F0F0F&text_color=444444&bg_color=F7F7F7" /><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=daschundchilde&layout=compact&theme=github_dark&hide_border=false&border_color=222222&langs_count=8&title_color=F5F5F5&text_color=ACACAC&bg_color=0A0A0A" alt="Top Languages" width="48.5%" /></picture></a>
-</p>
 
 <p align="center">
   <picture>
